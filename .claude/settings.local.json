@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(cd \"C:\\\\Users\\\\alexander.echeverri\\\\Desktop\\\\git2\\\\eFinacMockApi\" && dotnet build 2>&1)"
+    ]
+  }
+}

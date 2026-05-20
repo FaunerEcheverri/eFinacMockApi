@@ -1,0 +1,6 @@
+@eFinacMockApi_HostAddress = http://localhost:5232
+
+GET {{eFinacMockApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
